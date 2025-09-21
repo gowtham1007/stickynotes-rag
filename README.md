@@ -29,6 +29,28 @@ Your app is ready to be deployed!
 
 See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
 
+Supabase Notes App
+
+This project uses Supabaseas the backend and database service.  
+Follow the steps below to set up and test the project.
+
+
+Login Credentials
+
+- Email: ********
+- Password: ******
+
+
+Setup Instructions
+
+1. Go to [Supabase](https://supabase.com) and log in with the credentials.  
+2. Select the project from your Supabase dashboard.  
+3. Open the *SQL Editor*from the left sidebar.  
+4. Run the following SQL command to view the data in the notes table:
+
+   sql
+   SELECT * FROM notes;
+
 ### `npm run eject`
 
 **Note: this is a one-way operation. Once you `eject`, you can't go back!**
